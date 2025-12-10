@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programing\\Unity\\Suike\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|d:\\programing\\unity\\suike\\assets\\suike\\scripts\\fruitmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\fruitmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\fruitmanagerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\fruitmanagerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\mergemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\mergemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FruitManagerUI.cs",
+              "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\FruitManagerUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\FruitManagerUI.cs",
+              "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\FruitManagerUI.cs",
+              "RelativeToolTip": "Assets\\Suike\\Scripts\\FruitManagerUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:17:48.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Fruit.cs",
+              "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Fruit.cs",
+              "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Fruit.cs",
+              "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Fruit.cs",
+              "RelativeToolTip": "Assets\\Suike\\Scripts\\Fruit.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:21:28.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FruitManager.cs",
+              "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\FruitManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\FruitManager.cs",
+              "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\FruitManager.cs",
+              "RelativeToolTip": "Assets\\Suike\\Scripts\\FruitManager.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAwEoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:50:20.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MergeManager.cs",
+              "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\MergeManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\MergeManager.cs",
+              "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\MergeManager.cs",
+              "RelativeToolTip": "Assets\\Suike\\Scripts\\MergeManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:57:57.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "enums.cs",
+              "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\enums.cs",
+              "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\enums.cs",
+              "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\enums.cs",
+              "RelativeToolTip": "Assets\\Suike\\Scripts\\enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:50:20.749Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
