@@ -73,8 +73,8 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 759133fc2eef65a4795affc6711f45f2, type: 3}
-  m_Color: {r: 0.47348937, g: 1, b: 0.2235294, a: 1}
+  m_Sprite: {fileID: 21300000, guid: b06583d9032f4294688221d4c339c18e, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -98,7 +98,7 @@ GameObject:
   - component: {fileID: 7996291790557056661}
   - component: {fileID: 3683662455683566081}
   m_Layer: 0
-  m_Name: 03_Kiwi
+  m_Name: 03_Apple
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -152,9 +152,9 @@ CircleCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: -0.06}
   serializedVersion: 2
-  m_Radius: 0.48
+  m_Radius: 0.5
 --- !u!50 &7421877198889272706
 Rigidbody2D:
   serializedVersion: 4

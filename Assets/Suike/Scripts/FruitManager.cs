@@ -88,6 +88,10 @@ public class FruitManager : MonoBehaviour
         return spawnableFruits[nextFruitIndex].name;
     }
 
+    public Sprite GetNextFruitImage()
+    {
+        return spawnableFruits[nextFruitIndex].transform.GetChild(0).GetComponent<SpriteRenderer>().sprite;
+    }
     //---------Phần này là phần lấy vị trí click---------
     private Vector2 GetClickWorldPosition()                                    //Dùng vector lưu vị trí tọa độ click
     {
