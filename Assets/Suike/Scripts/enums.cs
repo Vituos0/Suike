@@ -7,10 +7,17 @@ public enum FruitType
     Blueberry,
     Cherry,
     Plum,   
-    Kiwi,
+    Apple,
     Peach,
     Orange,
     Melon,
     Coconut,
-    Watermelon,
+    Watermelon
+}
+
+public enum GameState
+{
+    Menu,
+    Game,
+    Gameover
 }
