@@ -9,6 +9,7 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject menuPanel;   
     [SerializeField] private GameObject gamePanel;   
     [SerializeField] private GameObject gameoverPanel;
+    [SerializeField] private GameObject settingPanel;
 
     private void Awake()
     {
@@ -52,6 +53,7 @@ public class UIManager : MonoBehaviour
         menuPanel.SetActive(true);
         gamePanel.SetActive(false);
         gameoverPanel.SetActive(false);
+        settingPanel.SetActive(false);
     }
     
     private void SetGame()
@@ -78,5 +80,14 @@ public class UIManager : MonoBehaviour
     public void NextButtonCallback()
     {
         GameManager.instance.ReloadLevel();
+    }
+
+    public void SettingsButtonCallback()
+    {
+        settingPanel.SetActive(true);
+    }
+    public void CloseSettingsPanel()
+    {
+        settingPanel.SetActive(false);
     }
 }

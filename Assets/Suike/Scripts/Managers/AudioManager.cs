@@ -29,13 +29,14 @@ public class AudioManager : MonoBehaviour
         
     }
 
+
     private void MergeProcessCallback(FruitType fruit , Vector2 mergePos)
     {
         PlayMergeSound();
     }
     public void PlayMergeSound()
     {
-        mergeSource.pitch = Random.Range(.9f, 1.1f);
+        mergeSource.pitch = Random.Range(1.1f, 1.3f);
         mergeSource.Play();
     }
 }

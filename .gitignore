@@ -12,6 +12,7 @@ MemoryCaptures/
 /Assets/AssetStoreTools*
 
 # VS/Rider IDE
+.vs/
 .vscode/
 *.csproj
 *.sln
