@@ -3,24 +3,24 @@
   "WorkspaceRootPath": "D:\\Programing\\Unity\\Suike\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|d:\\programing\\unity\\suike\\assets\\suike\\scripts\\bgmvolume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\bgmvolume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|d:\\programing\\unity\\suike\\assets\\suike\\scripts\\managers\\settingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\settingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|d:\\programing\\unity\\suike\\assets\\suike\\scripts\\managers\\ui manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\ui manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\mergepusheffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\mergepusheffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\mergemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\mergemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\fruitmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -31,24 +31,28 @@
       "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\mergepusheffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\mergepusheffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\gameovermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\gameovermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\ui manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\ui manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\mergemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\mergemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\managers\\fruitmanagerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\managers\\fruitmanagerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|D:\\Programing\\Unity\\Suike\\assets\\suike\\scripts\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6A187D-02EF-F441-28B6-8EA412B0DF2A}|Assembly-CSharp.csproj|solutionrelative:assets\\suike\\scripts\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -63,55 +67,68 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "BGMVolume.cs",
+              "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\BGMVolume.cs",
+              "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\BGMVolume.cs",
+              "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\BGMVolume.cs",
+              "RelativeToolTip": "Assets\\Suike\\Scripts\\BGMVolume.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T06:50:31.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "SettingsManager.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\SettingsManager.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\SettingsManager.cs",
               "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\SettingsManager.cs",
               "RelativeToolTip": "Assets\\Suike\\Scripts\\Managers\\SettingsManager.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwBsAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAACQmZmZmZk+wCYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-26T10:59:56.529Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "AudioManager.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\AudioManager.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\AudioManager.cs",
               "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\AudioManager.cs",
               "RelativeToolTip": "Assets\\Suike\\Scripts\\Managers\\AudioManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-25T07:11:36.779Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "MergePushEffect.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\MergePushEffect.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\MergePushEffect.cs",
               "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\MergePushEffect.cs",
               "RelativeToolTip": "Assets\\Suike\\Scripts\\Managers\\MergePushEffect.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAkwA4AAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwA4AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-22T19:18:18.483Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 2,
               "Title": "ScoreManager.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\ScoreManager.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\ScoreManager.cs",
               "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\ScoreManager.cs",
               "RelativeToolTip": "Assets\\Suike\\Scripts\\Managers\\ScoreManager.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAswFAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADcAAACwzMzMzMwwwFAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-20T17:19:15.57Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "GameOverManager.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\GameOverManager.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\GameOverManager.cs",
@@ -123,7 +140,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "UI Manager.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\UI Manager.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\UI Manager.cs",
@@ -131,8 +148,7 @@
               "RelativeToolTip": "Assets\\Suike\\Scripts\\Managers\\UI Manager.cs",
               "ViewState": "AgIAABoAAAAAAAAAAAAgwDcAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-16T05:19:56.833Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-16T05:19:56.833Z"
             },
             {
               "$type": "Document",
@@ -142,7 +158,7 @@
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\GameManager.cs",
               "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\GameManager.cs",
               "RelativeToolTip": "Assets\\Suike\\Scripts\\Managers\\GameManager.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAawA8AAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAawA8AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T05:40:20.144Z"
             },
@@ -154,25 +170,25 @@
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\FruitManager.cs",
               "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\FruitManager.cs",
               "RelativeToolTip": "Assets\\Suike\\Scripts\\Managers\\FruitManager.cs",
-              "ViewState": "AgIAAIEAAAAAAAAAAAAnwBMAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAjwIMAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T05:20:03.23Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "MergeManager.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\MergeManager.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\MergeManager.cs",
               "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\MergeManager.cs",
               "RelativeToolTip": "Assets\\Suike\\Scripts\\Managers\\MergeManager.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAgwB8AAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAA5wB8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T05:19:52.515Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "FruitManagerUI.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Managers\\FruitManagerUI.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Managers\\FruitManagerUI.cs",
@@ -184,19 +200,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 4,
               "Title": "Fruit.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Fruit.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\Fruit.cs",
               "ToolTip": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\Fruit.cs",
               "RelativeToolTip": "Assets\\Suike\\Scripts\\Fruit.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAuwF4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCIAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-06T18:21:28.676Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 3,
               "Title": "enums.cs",
               "DocumentMoniker": "D:\\Programing\\Unity\\Suike\\Assets\\Suike\\Scripts\\enums.cs",
               "RelativeDocumentMoniker": "Assets\\Suike\\Scripts\\enums.cs",
